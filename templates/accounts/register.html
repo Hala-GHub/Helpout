@@ -1,0 +1,23 @@
+{% extends "static_pages_templates/base.html" %}
+
+{% block h1 %}Register{% endblock %}
+
+{% block main %}
+<div class="max-w-md mx-auto mt-10 bg-white p-6 rounded shadow">
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+
+        <button type="submit" class="btn btn-success w-full mt-4">
+            Register
+        </button>
+    </form>
+
+    <p class="mt-4 text-center">
+        Already have an account?
+        <a href="{% url 'login' %}" class="text-blue-500">Login</a>
+    </p>
+
+</div>
+{% endblock %}

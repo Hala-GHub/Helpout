@@ -1,0 +1,48 @@
+{% extends 'static_pages_templates/base.html' %}
+
+{% block title %}Home{% endblock %}
+
+{% block h1 %}HELPOUT{% endblock %}
+{% block h2 %}Helping Newcomers Succeed{% endblock %}
+{% block p %}Support, guidance, and community for a better start{% endblock %}
+
+{% block main %}
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+    <div class="card bg-base-200 shadow-md p-4">
+        <h3 class="text-xl font-bold">English Learning</h3>
+        <p>Improve your language skills for daily life and work.</p>
+    </div>
+
+    <div class="card bg-base-200 shadow-md p-4">
+        <h3 class="text-xl font-bold">Career Coaching</h3>
+        <p>Get support with resumes, interviews, and job search.</p>
+    </div>
+
+    <div class="card bg-base-200 shadow-md p-4">
+        <h3 class="text-xl font-bold">Community Engagement</h3>
+        <p>Join events and connect with your local community.</p>
+    </div>
+
+    <div class="card bg-base-200 shadow-md p-4">
+        <h3 class="text-xl font-bold">Social & Networking</h3>
+        <p>Build relationships and grow your network.</p>
+    </div>
+
+</div>
+
+<br>
+
+<h3 class="text-xl font-bold mb-2">Organization Info</h3>
+
+<div class="card bg-base-200 shadow-md p-4">
+    <ul class="space-y-1">
+        {% for key, value in my_dict.items %}
+            <li><strong>{{ key }}:</strong> {{ value }}</li>
+        {% endfor %}
+    </ul>
+</div>
+
+
+{% endblock %}

@@ -1,0 +1,46 @@
+{% extends 'static_pages_templates/base.html' %}
+
+{% block title %}Services{% endblock %}
+
+{% block h1 %}Our Services{% endblock %}
+{% block h2 %}How We Help{% endblock %}
+{% block p %}Explore the support we offer to newcomers{% endblock %}
+
+{% block main %}
+
+<!--  Message for non-logged users -->
+{% if message %}
+    <div class="bg-yellow-100 text-yellow-800 p-4 rounded mb-6 text-center font-semibold">
+        {{ message }}
+        <br>
+        <a href="/accounts/login/" class="text-green-600 underline">Login</a> or
+        <a href="/accounts/register/" class="text-green-600 underline">Register</a>
+    </div>
+{% endif %}
+
+<!--  Services content -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+    <div class="card bg-base-200 p-4 shadow">
+        <h3 class="font-bold text-lg">English Learning</h3>
+        <p>Language classes to improve communication skills.</p>
+    </div>
+
+    <div class="card bg-base-200 p-4 shadow">
+        <h3 class="font-bold text-lg">Career Coaching</h3>
+        <p>Resume building and job search support.</p>
+    </div>
+
+    <div class="card bg-base-200 p-4 shadow">
+        <h3 class="font-bold text-lg">Community Engagement</h3>
+        <p>Join local events and meet new people.</p>
+    </div>
+
+    <div class="card bg-base-200 p-4 shadow">
+        <h3 class="font-bold text-lg">Social & Networking</h3>
+        <p>Connect and grow your professional network.</p>
+    </div>
+
+</div>
+
+{% endblock %}
